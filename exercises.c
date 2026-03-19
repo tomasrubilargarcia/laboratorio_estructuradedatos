@@ -52,6 +52,15 @@ Crea una función que reciba una lista de enteros (int*) y
 retorne la suma de sus elementos.
 */
 int sumaLista(List *L) {
+   int *dato;              //int * ya que toma direccion de memoria
+   int sumadatos = 0;   
+   dato = (int*)first(L);   //dato
+   while(dato != NULL){
+      sumadatos += *dato;
+      dato = (int*)next(L);
+   }
+   printf("%d", sumadatos);
+   
    return 0;
 }
 
