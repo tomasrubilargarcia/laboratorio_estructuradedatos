@@ -57,7 +57,7 @@ int sumaLista(List *L) {
    dato = first(L);   //dato
    while(dato != NULL){
       sumadatos += *dato;
-      dato = (int*)next(L);
+      dato = next(L);
    }
    
    return sumadatos;
