@@ -59,9 +59,8 @@ int sumaLista(List *L) {
       sumadatos += *dato;
       dato = (int*)next(L);
    }
-   printf("%d", sumadatos);
    
-   return 0;
+   return sumadatos;
 }
 
 /*
