@@ -229,3 +229,15 @@ Sat Mar 21 05:08:03 PM UTC 2026:
  tests:  3|2
 total_score: 40/70
 91c054c
+Sat Mar 21 05:18:59 PM UTC 2026: 
+ exercises.c | 6 ++++++
+ 1 file changed, 6 insertions(+)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:104:21: error: dereferencing ‘void *’ pointer [-Werror]
+  104 |       pushFront(P2, *pointer);        //posiciono *pointer al inicio de la pila P2
+      |                     ^~~~~~~~
+exercises.c:104:21: error: invalid use of void expression
+cc1: all warnings being treated as errors
+7571a26
