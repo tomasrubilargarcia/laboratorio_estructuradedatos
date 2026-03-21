@@ -67,3 +67,18 @@ Sat Mar 21 03:13:05 PM UTC 2026:
  tests:  2|3
 total_score: 20/70
 5213ccb
+Sat Mar 21 03:25:20 PM UTC 2026: 
+ exercises.c | 7 ++++++-
+ 1 file changed, 6 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘eliminaElementos’:
+exercises.c:81:4: error: variable ‘elementList’ has initializer but incomplete type
+   81 |    List elementList = &L;
+      |    ^~~~
+exercises.c:81:9: error: storage size of ‘elementList’ isn’t known
+   81 |    List elementList = &L;
+      |         ^~~~~~~~~~~
+exercises.c:81:9: error: unused variable ‘elementList’ [-Werror=unused-variable]
+cc1: all warnings being treated as errors
+86f1325
