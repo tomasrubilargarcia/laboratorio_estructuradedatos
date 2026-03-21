@@ -139,7 +139,7 @@ int parentesisBalanceados(char *cadena) {
             (cadena[i] == '}' && *limit != '{') ||
             (cadena[i] == ']' && *limit != '[')) {
 
-            return ;
+            return 1;
             }
          }
    }
