@@ -134,23 +134,23 @@ int parentesisBalanceados(char *cadena) {
 
          char *limit = (char*) popFront(pila);  //saca el ultimo (tope de la pila)
          
-         if (limit == NULL ||                           //si la pila esta vacia o
-            (cadena[i] == ')' && *limit != '(') ||
+         if (limit == NULL){
+            return 1;
+         }
+         
+         if ((cadena[i] == ')' && *limit != '(') ||
             (cadena[i] == '}' && *limit != '{') ||
             (cadena[i] == ']' && *limit != '[')) {      //el que cerro no coincide con el que abrió
 
-            printf("0");
-            return 0;                                 //no son balanceados 
+            return 1;                                 //no son balanceados 
             }
          }
    }
    
-   if (get_size(pila) == 0){
-      printf("1");
-      return 1; 
+   if (get_size(pila) == 0){  //si la pila está vacia
+      return 0; //son balanceados
    }
 
-   printf("0");
-   return 0;   
+   return 1;   //no son balanceados
 }
 
