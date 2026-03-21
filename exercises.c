@@ -57,19 +57,15 @@ Crea una función que reciba una lista de enteros (int*) y
 retorne la suma de sus elementos.
 */
 int sumaLista(List *L) {
- List* listaAux = create_list();   //creo una lista auxiliar
-
-   first(L);                       //me posiciono en el primer elemento
-   while(get_size(L) > 0){         //veo q el tamaño de la lista L sea mayor a 0 (que no este vacia)
-      int *num = popFromt(L);   //veo el elemento, almaceno su direccion en *num y lo elimino
-
-      if(*num != elem){         
-         pushBack(listaAux, num);     //si num es distinto a elemento, lo coloco al final
-      }
+   int suma = 0;
+   int *num = first(L);
+   while(num != NULL)
+      suma += *num;
+      num = next(L);
    }
-   
-   return listaAux;
+   return suma
 }
+ 
 
 /*
 Ejercicio 3.
@@ -81,18 +77,19 @@ posiciona en el elemento anterior.
 */
 
 void eliminaElementos(List *L, int elem){
-   first(L);
+   List* listaAux = create_list();   //creo una lista auxiliar
 
-   while(getCurrent(L) != NULL){
-      int* num = (int*) getCurrent(L);  //necesitamos definir que tipo de dato obtendré en num por eso el casteo (int*)
+      first(L);                       //me posiciono en el primer elemento
+      while(get_size(L) > 0){         //veo q el tamaño de la lista L sea mayor a 0 (que no este vacia)
+         int *num = popFront(L);   //veo el elemento, almaceno su direccion en *num y lo elimino
 
-      if (*num == elem){
-         popCurrent(L);
-      }else{
-         next(L);
+         if(*num != elem){         
+            pushBack(listaAux, num);     //si num es distinto a elemento, lo coloco al final
+         }
       }
+
+      return listaAux;
    }
-}
 
 /*
 Ejercicio 4.
