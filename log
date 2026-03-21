@@ -439,3 +439,16 @@ Sat Mar 21 06:55:48 PM UTC 2026:
  tests:  4|1
 total_score: 50/70
 0eeaaf2
+Sat Mar 21 06:56:57 PM UTC 2026: 
+ exercises.c | 13 +++++--------
+ 1 file changed, 5 insertions(+), 8 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:137:29: error: expected expression before ‘||’ token
+  137 |          if (limit == NULL) ||
+      |                             ^~
+exercises.c:140:48: error: expected statement before ‘)’ token
+  140 |             (cadena[i] == ']' && *limit != '[')) {      //el que cerro no coincide con el que abrió
+      |                                                ^
+76feab1
