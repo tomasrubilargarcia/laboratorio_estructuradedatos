@@ -210,3 +210,16 @@ exercises.c:65:4: error: control reaches end of non-void function [-Werror=retur
       |    ^
 cc1: all warnings being treated as errors
 1effcdb
+Sat Mar 21 05:07:40 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘eliminaElementos’:
+exercises.c:91:14: error: ‘return’ with a value, in function returning void [-Wreturn-mismatch]
+   91 |       return listaAux;
+      |              ^~~~~~~~
+exercises.c:79:6: note: declared here
+   79 | void eliminaElementos(List *L, int elem){
+      |      ^~~~~~~~~~~~~~~~
+bbe0498
