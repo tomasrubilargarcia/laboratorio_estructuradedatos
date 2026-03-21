@@ -125,29 +125,32 @@ int parentesisBalanceados(char *cadena) {
 
    for (int i=0; cadena[i] != '\0'; i++){ //recorremos la cadena hasta el final
       if (cadena[i] == '(' || cadena[i] == '{' || cadena[i] == '['){   //si encuentra parentesis que abre
-         char *new = (char*)malloc(sizeof(char));
+         char *new = (char*)malloc(sizeof(char)); //reservamos memoria
          *new = cadena[i];      //guarda el caracter en memoria 
-         pushFront(pila, new);  // y lo mete a la pila, adelante
+         pushFront(pila, new);  // y lo mete a la pila, al frente
          
       }
       else if(cadena[i] == ')' || cadena[i] == '}' || cadena[i] == ']'){ //si encuentra parentesis que cierra
 
-         char *limit = (char*) popFront(pila);  //saca el ultimo que se cierra (tope de la pila)
+         char *limit = (char*) popFront(pila);  //saca el ultimo (tope de la pila)
          
          if (limit == NULL ||                           //si la pila esta vacia o
             (cadena[i] == ')' && *limit != '(') ||
             (cadena[i] == '}' && *limit != '{') ||
             (cadena[i] == ']' && *limit != '[')) {      //el que cerro no coincide con el que abrió
 
-            return 0;                                   
+            printf("0");
+            return 0;                                 //no son balanceados 
             }
          }
    }
    
    if (get_size(pila) == 0){
-      return 1;
+      printf("1");
+      return 1; 
    }
-   
-   return 0;
+
+   printf("0");
+   return 0;   
 }
 
