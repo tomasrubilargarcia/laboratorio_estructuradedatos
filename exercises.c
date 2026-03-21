@@ -116,11 +116,28 @@ void copia_pila(Stack* P1, Stack* P2) {
 /*
 Ejercicio 5.
 La función verifica si la cadena de entrada tiene sus 
-paraéntesis balanceados. Retorna 1 si están balanceados,
+paréntesis balanceados. Retorna 1 si están balanceados,
 0 en caso contrario.
 */
 
 int parentesisBalanceados(char *cadena) {
-   return 0;
+   List *pila = create_list();
+
+   for (int i=0; cadena[i] != '\0'; i++){
+      if (cadena[i] == '('){
+         pushFront(pila, &cadena[i]);
+      }
+      else if(cadena[i] == '('){
+         if (popFront(pila) == NULL){
+            return 1;
+         }
+      }
+   }
+   
+   if(get_size(pila) == 0){
+      return 0
+   }
+   
+   return 1;
 }
 
