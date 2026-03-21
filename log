@@ -353,3 +353,16 @@ Sat Mar 21 06:13:51 PM UTC 2026:
  tests:  4|1
 total_score: 50/70
 32f0b97
+Sat Mar 21 06:24:54 PM UTC 2026: 
+ exercises.c | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:142:13: error: ‘return’ with no value, in function returning non-void [-Wreturn-mismatch]
+  142 |             return ;
+      |             ^~~~~~
+exercises.c:123:5: note: declared here
+  123 | int parentesisBalanceados(char *cadena) {
+      |     ^~~~~~~~~~~~~~~~~~~~~
+6bbb0d8
