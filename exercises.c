@@ -57,15 +57,18 @@ Crea una función que reciba una lista de enteros (int*) y
 retorne la suma de sus elementos.
 */
 int sumaLista(List *L) {
-   int *dato;              //int * ya que toma direccion de memoria
-   int sumadatos = 0;   
-   dato = first(L);   //dato
-   while(dato != NULL){
-      sumadatos += *dato;
-      dato = next(L);
+ List* listaAux = create_list();   //creo una lista auxiliar
+
+   first(L);                       //me posiciono en el primer elemento
+   while(get_size(L) > 0){         //veo q el tamaño de la lista L sea mayor a 0 (que no este vacia)
+      int *num = popFromt(L);   //veo el elemento, almaceno su direccion en *num y lo elimino
+
+      if(*num != elem){         
+         pushBack(listaAux, num);     //si num es distinto a elemento, lo coloco al final
+      }
    }
    
-   return sumadatos;
+   return listaAux;
 }
 
 /*
