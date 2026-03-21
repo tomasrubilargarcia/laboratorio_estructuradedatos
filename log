@@ -408,3 +408,22 @@ Sat Mar 21 06:52:52 PM UTC 2026:
  tests:  4|1
 total_score: 50/70
 b8521a6
+Sat Mar 21 06:53:35 PM UTC 2026: 
+ exercises.c | 3 +++
+ 1 file changed, 3 insertions(+)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:145:24: error: expected ‘;’ before ‘return’
+  145 |             free(limit)
+      |                        ^
+      |                        ;
+  146 |             return 1;                                 //no son balanceados
+      |             ~~~~~~      
+exercises.c:149:24: error: expected ‘;’ before ‘}’ token
+  149 |             free(limit)
+      |                        ^
+      |                        ;
+  150 |          }
+      |          ~              
+db7f12e
