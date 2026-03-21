@@ -100,3 +100,21 @@ exercises.c:84:18: error: initialization of ‘int *’ from ‘int’ makes poi
       |                  ^~~~~~~~~~
 cc1: all warnings being treated as errors
 eebba10
+Sat Mar 21 04:36:24 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘eliminaElementos’:
+exercises.c:83:10: error: implicit declaration of function ‘getCurrent’; did you mean ‘popCurrent’? [-Wimplicit-function-declaration]
+   83 |    while(getCurrent(L) != NULL){
+      |          ^~~~~~~~~~
+      |          popCurrent
+exercises.c:83:24: error: comparison between pointer and integer [-Werror]
+   83 |    while(getCurrent(L) != NULL){
+      |                        ^~
+exercises.c:84:18: error: cast to pointer from integer of different size [-Werror=int-to-pointer-cast]
+   84 |       int* num = (int*) getCurrent(L);  //necesitamos definir que tipo de dato obtendré en num por eso el casteo (int*)
+      |                  ^
+cc1: all warnings being treated as errors
+84b6490

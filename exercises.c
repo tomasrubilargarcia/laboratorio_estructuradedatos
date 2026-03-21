@@ -81,7 +81,7 @@ void eliminaElementos(List *L, int elem){
    first(L);
 
    while(getCurrent(L) != NULL){
-      int *num = getCurrent(L);
+      int* num = (int*) getCurrent(L);  //necesitamos definir que tipo de dato obtendré en num por eso el casteo (int*)
 
       if (*num == elem){
          popCurrent(L);
