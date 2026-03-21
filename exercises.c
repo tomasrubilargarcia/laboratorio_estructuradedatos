@@ -139,15 +139,15 @@ int parentesisBalanceados(char *cadena) {
             (cadena[i] == '}' && *limit != '{') ||
             (cadena[i] == ']' && *limit != '[')) {      //el que cerro no coincide con el que abrió
 
-            return 1;                                   
+            return 0;                                   
             }
          }
    }
    
    if (get_size(pila) == 0){
-      return 0;
+      return 1;
    }
    
-   return 1;
+   return 0;
 }
 
