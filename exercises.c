@@ -44,7 +44,9 @@ Al finalizar retorna la lista creada.
 List* crea_lista() {
    List* L = create_list();
    for(int i=0; i<10; i++){
-      pushBack(L, *i);
+      int *puntero = malloc(sizeof(int));
+      *puntero = i;
+      pushBack(L, puntero);
    }
    return L;
 }

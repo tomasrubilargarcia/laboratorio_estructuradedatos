@@ -55,3 +55,9 @@ exercises.c:47:19: error: invalid type argument of unary ‘*’ (have ‘int’
    47 |       pushBack(L, *i);
       |                   ^~
 cb6f1c4
+Sat Mar 21 03:05:54 PM UTC 2026: 
+ exercises.c | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+ tests:  1|4
+total_score: 10/70
+4538bd7
