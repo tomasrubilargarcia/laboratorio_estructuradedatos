@@ -28,3 +28,14 @@ Sat Mar 21 02:54:45 PM UTC 2026:
  tests:  1|4
 total_score: 10/70
 7f42cf5
+Sat Mar 21 03:01:03 PM UTC 2026: 
+ exercises.c | 5 +----
+ 1 file changed, 1 insertion(+), 4 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘crea_lista’:
+exercises.c:47:7: error: implicit declaration of function ‘PushBack’; did you mean ‘pushBack’? [-Wimplicit-function-declaration]
+   47 |       PushBack(L, &i);
+      |       ^~~~~~~~
+      |       pushBack
+c55e0e2
