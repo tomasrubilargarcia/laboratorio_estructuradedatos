@@ -134,7 +134,7 @@ int parentesisBalanceados(char *cadena) {
 
          char *limit = (char*) popFront(pila);  //saca el ultimo (tope de la pila)
          
-         if (limit == NULL) || 
+         if (limit == NULL || 
             (cadena[i] == ')' && *limit != '(') ||
             (cadena[i] == '}' && *limit != '{') ||
             (cadena[i] == ']' && *limit != '[')) {      //el que cerro no coincide con el que abrió

@@ -452,3 +452,9 @@ exercises.c:140:48: error: expected statement before ‘)’ token
   140 |             (cadena[i] == ']' && *limit != '[')) {      //el que cerro no coincide con el que abrió
       |                                                ^
 76feab1
+Sat Mar 21 06:57:20 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ tests:  9|0
+total_score: 70/70
+755c620
