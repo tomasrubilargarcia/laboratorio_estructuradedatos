@@ -82,3 +82,21 @@ exercises.c:81:9: error: storage size of ‘elementList’ isn’t known
 exercises.c:81:9: error: unused variable ‘elementList’ [-Werror=unused-variable]
 cc1: all warnings being treated as errors
 86f1325
+Sat Mar 21 03:35:42 PM UTC 2026: 
+ exercises.c | 13 +++++++++----
+ 1 file changed, 9 insertions(+), 4 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘eliminaElementos’:
+exercises.c:83:10: error: implicit declaration of function ‘getCurrent’; did you mean ‘popCurrent’? [-Wimplicit-function-declaration]
+   83 |    while(getCurrent(L) != NULL){
+      |          ^~~~~~~~~~
+      |          popCurrent
+exercises.c:83:24: error: comparison between pointer and integer [-Werror]
+   83 |    while(getCurrent(L) != NULL){
+      |                        ^~
+exercises.c:84:18: error: initialization of ‘int *’ from ‘int’ makes pointer from integer without a cast [-Wint-conversion]
+   84 |       int *num = getCurrent(L);
+      |                  ^~~~~~~~~~
+cc1: all warnings being treated as errors
+eebba10

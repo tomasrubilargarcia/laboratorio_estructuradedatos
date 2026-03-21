@@ -78,10 +78,15 @@ posiciona en el elemento anterior.
 */
 
 void eliminaElementos(List *L, int elem){
-   List elementList = &L;
-   while(elementList != NULL){
-      if(elementList == elem){
-         popCurrent(elementList);
+   first(L);
+
+   while(getCurrent(L) != NULL){
+      int *num = getCurrent(L);
+
+      if (*num == elem){
+         popCurrent(L);
+      }else{
+         next(L);
       }
    }
 }
