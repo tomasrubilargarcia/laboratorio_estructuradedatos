@@ -142,11 +142,8 @@ int parentesisBalanceados(char *cadena) {
             (cadena[i] == '}' && *limit != '{') ||
             (cadena[i] == ']' && *limit != '[')) {      //el que cerro no coincide con el que abrió
 
-            free(limit);
             return 1;                                 //no son balanceados 
             }
-
-            free(limit);
          }
    }
    
