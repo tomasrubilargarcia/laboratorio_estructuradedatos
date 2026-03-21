@@ -124,20 +124,24 @@ int parentesisBalanceados(char *cadena) {
    List *pila = create_list();
 
    for (int i=0; cadena[i] != '\0'; i++){
-      if (cadena[i] == '('){
+      if (cadena[i] == '(' || cadena[i] == '{' || cadena[i] == '['){
          pushFront(pila, &cadena[i]);
       }
-      else if(cadena[i] == ')'){
-         if (popFront(pila) == NULL){
-            return 1;
+      else if(cadena[i] == ')' || cadena[i] == '}' || cadena[i] == ']'){
+
+         char *limit = (char*) popFront(pila);
+         
+         if (limit == NULL ||
+            (cadena[i] == '(' && cadena[i] == ')') ||
+            (cadena[i] == '{' && cadena[i] == '}') ||
+            (cadena[i] == '[' && cadena[i] == ']')) {
+
+            return 0;
+            }
          }
       }
    }
    
-   if(get_size(pila) == 0){
-      return 1;
-   }
-   
-   return 0;
+   return get_size(pila) == 0;
 }
 
