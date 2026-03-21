@@ -121,33 +121,33 @@ paréntesis balanceados. Retorna 1 si están balanceados,
 */
 
 int parentesisBalanceados(char *cadena) {
-   List *pila = create_list();
+   List *pila = create_list();   //creamos una pila q usaremos de lista
 
-   for (int i=0; cadena[i] != '\0'; i++){
-      if (cadena[i] == '(' || cadena[i] == '{' || cadena[i] == '['){
+   for (int i=0; cadena[i] != '\0'; i++){ //recorremos la cadena hasta el final
+      if (cadena[i] == '(' || cadena[i] == '{' || cadena[i] == '['){   //si encuentra parentesis que abre
          char *new = (char*)malloc(sizeof(char));
-         *new = cadena[i];
-         pushFront(pila, new);
+         *new = cadena[i];      //guarda el caracter en memoria 
+         pushFront(pila, new);  // y lo mete a la pila, adelante
          
       }
-      else if(cadena[i] == ')' || cadena[i] == '}' || cadena[i] == ']'){
+      else if(cadena[i] == ')' || cadena[i] == '}' || cadena[i] == ']'){ //si encuentra parentesis que cierra
 
-         char *limit = (char*) popFront(pila);
+         char *limit = (char*) popFront(pila);  //saca el ultimo que se cierra (tope de la pila)
          
-         if (limit == NULL ||
+         if (limit == NULL ||                           //si la pila esta vacia o
             (cadena[i] == ')' && *limit != '(') ||
             (cadena[i] == '}' && *limit != '{') ||
-            (cadena[i] == ']' && *limit != '[')) {
+            (cadena[i] == ']' && *limit != '[')) {      //el que cerro no coincide con el que abrió
 
-            return 0;
+            return 1;                                   
             }
          }
    }
    
    if (get_size(pila) == 0){
-      return 1;
+      return 0;
    }
    
-   return 0;
+   return 1;
 }
 
