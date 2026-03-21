@@ -101,7 +101,7 @@ void copia_pila(Stack* P1, Stack* P2) {
 
    while(get_size(P1) != 0){            //mientras el tamaño de P1 sea distinto de 0
       void *pointer = popFront(P1);   //muestro el primer elemento de P1 almaceno en *p y lo borro
-      pushFront(P2, pointer);        //posiciono *pointer al inicio de la pila P2
+      pushBack(P2, pointer);        //posiciono *pointer al inicio de la pila P2
    }
 }
 
