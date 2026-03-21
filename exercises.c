@@ -97,11 +97,19 @@ Puedes usar una pila auxiliar.
 */
 
 void copia_pila(Stack* P1, Stack* P2) {
-   first(P1);                              //me posiciono en el primer elemento de P1
+   Stack* P3 = create_list();    //creo una lista auxiliar pq no puedo ver un elemento sin borrarlo
+   first(P1);                      //me posiciono en el primer elemento de P1
 
    while(get_size(P1) != 0){            //mientras el tamaño de P1 sea distinto de 0
       void *pointer = popFront(P1);   //muestro el primer elemento de P1 almaceno en *p y lo borro
-      pushBack(P2, pointer);        //posiciono *pointer al inicio de la pila P2
+      pushBack(P2, pointer);        //posiciono "pointer" al final de la pila P2
+      pushBack(P3, pointer);        //y almaceno en la lista auxiliar igual
+   }
+   
+   first(P3);                          //me posiciono en el primer elemento de P3
+   while(get_size(P3) != 0){          //mientras P3 tenga elementos
+      void *pointy = popFront(P3);   //posiciono "pointy" al final de la pila P1
+      pushBack(P1, pointy);
    }
 }
 
