@@ -241,3 +241,19 @@ exercises.c:104:21: error: dereferencing ‘void *’ pointer [-Werror]
 exercises.c:104:21: error: invalid use of void expression
 cc1: all warnings being treated as errors
 7571a26
+Sat Mar 21 05:19:29 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:104:21: error: passing argument 2 of ‘pushFront’ makes pointer from integer without a cast [-Wint-conversion]
+  104 |       pushFront(P2, *pointer);        //posiciono *pointer al inicio de la pila P2
+      |                     ^~~~~~~~
+      |                     |
+      |                     int
+In file included from exercises.c:6:
+arraylist.h:17:31: note: expected ‘void *’ but argument is of type ‘int’
+   17 | void pushFront(List *L, void *dato);
+      |                         ~~~~~~^~~~
+9699200
