@@ -87,8 +87,6 @@ void eliminaElementos(List *L, int elem){
             pushBack(listaAux, num);     //si num es distinto a elemento, lo coloco al final
          }
       }
-
-      return listaAux;
    }
 
 /*

@@ -223,3 +223,9 @@ exercises.c:79:6: note: declared here
    79 | void eliminaElementos(List *L, int elem){
       |      ^~~~~~~~~~~~~~~~
 bbe0498
+Sat Mar 21 05:08:03 PM UTC 2026: 
+ exercises.c | 2 --
+ 1 file changed, 2 deletions(-)
+ tests:  3|2
+total_score: 40/70
+91c054c
