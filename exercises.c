@@ -141,6 +141,9 @@ int parentesisBalanceados(char *cadena) {
          }
    }
    
-   return get_size(pila) == 0;
+   if (get_size(pila) == 0){
+      return 0;
+   }
+   return 1;
 }
 
