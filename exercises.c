@@ -136,7 +136,7 @@ int parentesisBalanceados(char *cadena) {
             (cadena[i] == '{' && cadena[i] == '}') ||
             (cadena[i] == '[' && cadena[i] == ']')) {
 
-            return 0;
+            return 1;
             }
          }
    }
@@ -144,6 +144,7 @@ int parentesisBalanceados(char *cadena) {
    if (get_size(pila) == 0){
       return 0;
    }
+   
    return 1;
 }
 
