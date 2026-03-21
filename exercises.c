@@ -132,9 +132,9 @@ int parentesisBalanceados(char *cadena) {
          char *limit = (char*) popFront(pila);
          
          if (limit == NULL ||
-            (cadena[i] == '(' && cadena[i] == ')') ||
-            (cadena[i] == '{' && cadena[i] == '}') ||
-            (cadena[i] == '[' && cadena[i] == ']')) {
+            (cadena[i] == '(' && *limit != ')') ||
+            (cadena[i] == '{' && *limit != '}') ||
+            (cadena[i] == '[' && *limit != ']')) {
 
             return 1;
             }
